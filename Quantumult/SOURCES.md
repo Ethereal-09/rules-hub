@@ -3,15 +3,7 @@
 自动生成；仅记录本次成功镜像且被当前配置引用的功能文件。
 旧文件为兼容客户端缓存会保留在 assets/，不代表仍处于启用状态。
 
-本次：分流 9、重写 35、脚本引用 137；失败 3、跳过 0。
-
-## 未能镜像（保留上游原链接）
-
-以下条目仍指向上游地址；若上游不可达，客户端侧不会生效。
-
-- `https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_8ae314ae6a73a225.list` — HTTPError: HTTP Error 404: Not Found
-- `https://magicrule.pages.dev/data/_shared/artifacts/Spotify_rules_e2de74aedecac710.list` — HTTPError: HTTP Error 404: Not Found
-- `https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_60fc94eb42cdb5a8.list` — HTTPError: HTTP Error 404: Not Found
+本次：分流 12、重写 35、脚本引用 137；失败 0、跳过 0。
 
 ## 成功镜像
 
@@ -19,13 +11,16 @@
 |---|---|---|
 | [`assets/filter/ASN-China-7d24066b4969b19c.list`](assets/filter/ASN-China-7d24066b4969b19c.list) | `https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list` | `50f106604b9da0b0adc3f17f0d004dd129684ae95811ac29f13471332c8bcafa` |
 | [`assets/filter/Ai-f1e9b2263f96f425.yaml`](assets/filter/Ai-f1e9b2263f96f425.yaml) | `https://ddgksf2013.top/filter/Ai.yaml` | `f32c38ed10fb498dcc3b8e65a1767ac6fc95e005b1cbfe0a60e35c1f78635f13` |
+| [`assets/filter/Apple-091ac4d3abc7f5ca.list`](assets/filter/Apple-091ac4d3abc7f5ca.list) | `https://ddgksf2013.top/filter/Apple.list` | `3f6a714c10fb49d62a5a66f46f497f3e7c7ad68a336696c162871eda5ae20609` |
+| [`assets/filter/Github-f15d24a1250576a6.list`](assets/filter/Github-f15d24a1250576a6.list) | `https://ddgksf2013.top/filter/Github.list` | `8e42236c275d463f8d66151b6174ce13275ecd81022a84d861e65150a3027518` |
 | [`assets/filter/GoogleVoice-ce4a2504ce0056f2.list`](assets/filter/GoogleVoice-ce4a2504ce0056f2.list) | `https://raw.githubusercontent.com/ddgksf2013/Filter/master/GoogleVoice.list` | `7176bb89c9a3c010a2a8e3601c576c3d9259f34ab1c97d02c79337aa00d3e904` |
 | [`assets/filter/Proxy-03eaa7d5c9f67508.list`](assets/filter/Proxy-03eaa7d5c9f67508.list) | `https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list` | `2292abb55f20caf031ffbb7011c84b85c2246f54ae050fe416323da1fd2b8ead` |
+| [`assets/filter/Spotify-1932683a92caa364.list`](assets/filter/Spotify-1932683a92caa364.list) | `https://ddgksf2013.top/filter/Spotify.list` | `589f644e790923683206f4e1bbf1680bf6b4c6ab710fb40e15177a08097ab2e5` |
 | [`assets/filter/Streaming-401ff58cd3dd9bdc.list`](assets/filter/Streaming-401ff58cd3dd9bdc.list) | `https://raw.githubusercontent.com/ddgksf2013/Filter/master/Streaming.list` | `d3ba8500f7202942d4ba1f1830b8d01274ff1a4066ad300a9872f9b03431c95a` |
 | [`assets/filter/StreamingSE-b36e4153128bea44.list`](assets/filter/StreamingSE-b36e4153128bea44.list) | `https://raw.githubusercontent.com/ddgksf2013/Filter/master/StreamingSE.list` | `29fc51068ad90bdd6f2066e60e7b666f9f1eda31486cc4cc4bc8e7ca60a5e476` |
 | [`assets/filter/Unbreak-14877bc2dac1b851.list`](assets/filter/Unbreak-14877bc2dac1b851.list) | `https://raw.githubusercontent.com/ddgksf2013/Filter/master/Unbreak.list` | `200f6b9fb07f8570ac27b62f6b0cfbfc7b131785820dffd39a30076af0ebe13e` |
 | [`assets/filter/WeChat-b13e9db20545b0eb.list`](assets/filter/WeChat-b13e9db20545b0eb.list) | `https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list` | `f2b1097292162858845d3b4f99058f047e0715bef4a0e6202b40a10af5c38e2c` |
-| [`assets/filter/qx-84c28310906987ec.conf`](assets/filter/qx-84c28310906987ec.conf) | `https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf` | `14a1a958aa9aba619c52e2db331dd2b7c4404b2e35a7cf84b56c2625e4170883` |
+| [`assets/filter/qx-84c28310906987ec.conf`](assets/filter/qx-84c28310906987ec.conf) | `https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf` | `9b71539ce4d288b22e434e4220a5d3a1593fef68d2a1bdf4855632776aa8981d` |
 | [`assets/rewrite/AmapAds-82184e0240b0dea4.conf`](assets/rewrite/AmapAds-82184e0240b0dea4.conf) | `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/AmapAds.conf` | `8b72f89be64f0a8ae571ce47a9dd756cc9667d21b641da2c9e96f9c0f48708d1` |
 | [`assets/rewrite/Applet-3edda6ad809e23e4.conf`](assets/rewrite/Applet-3edda6ad809e23e4.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Applet.conf` | `f4f29c9c8ecf175bdd8ed733aa49af145e3261baa2c7e3354986836fb4c8f2b2` |
 | [`assets/rewrite/BiliBiliAdsLite-fda71e86f6378aac.conf`](assets/rewrite/BiliBiliAdsLite-fda71e86f6378aac.conf) | `https://ddgksf2013.top/rewrite/BiliBiliAdsLite.conf` | `9a02f59f36b632cc3acfc40e2b4ea0d57d350ec0c1ed2c56b3e0d6048ffd089e` |
@@ -51,7 +46,7 @@
 | [`assets/rewrite/TaoPiaoPiaoAds-3bb8fecc519e9d58.conf`](assets/rewrite/TaoPiaoPiaoAds-3bb8fecc519e9d58.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/TaoPiaoPiaoAds.conf` | `407478ae46a2fdff4dc920cedc23dbea5e5b93c463f89526e7ca87786d537022` |
 | [`assets/rewrite/TieBaAds-12247aafd15d1945.conf`](assets/rewrite/TieBaAds-12247aafd15d1945.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/TieBaAds.conf` | `f9ddb47b615bcd987d5ca19a6b3598f7e2def0b2c35dceda46e5cf23d611c05a` |
 | [`assets/rewrite/UnblockURLinWeChat-7640bb432fb6f735.conf`](assets/rewrite/UnblockURLinWeChat-7640bb432fb6f735.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Function/UnblockURLinWeChat.conf` | `734415667a5fa02b7f5375f8722abd0497ebbe6f3b98986646d77db56a33fd62` |
-| [`assets/rewrite/WeiboEnhanced-81307e6ea6809fcd.conf`](assets/rewrite/WeiboEnhanced-81307e6ea6809fcd.conf) | `https://ddgksf2013.top/rewrite/WeiboEnhanced.conf` | `1385d653e38101cac12898942b0657c6f5fb4cc13331d5f281bdc1343def4f41` |
+| [`assets/rewrite/WeiboEnhanced-81307e6ea6809fcd.conf`](assets/rewrite/WeiboEnhanced-81307e6ea6809fcd.conf) | `https://ddgksf2013.top/rewrite/WeiboEnhanced.conf` | `77e93955a98a9d0309778c1b5dace3ae5a1ed7056dc97e3753d729de211fb777` |
 | [`assets/rewrite/XiaoHongShuAds-b20c3106705ca7e6.conf`](assets/rewrite/XiaoHongShuAds-b20c3106705ca7e6.conf) | `https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf` | `cc3cab67295d02b95648e300860364e26d286a56c91105a11929d4f5e4c9bc9d` |
 | [`assets/rewrite/XiaoYuZhouAds-e38275611de05f30.conf`](assets/rewrite/XiaoYuZhouAds-e38275611de05f30.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/XiaoYuZhouAds.conf` | `99fb43e0eab706d199cec15e265fd7e9da50125cc4f248d2ee714e98b688c181` |
 | [`assets/rewrite/Ximalaya-72dab34e14ae32d5.conf`](assets/rewrite/Ximalaya-72dab34e14ae32d5.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Ximalaya.conf` | `f8b3d77906f90f1e75bdd5eb1d7b1e6a739094747db4a56ec6dac0c8d3550dde` |
@@ -103,7 +98,7 @@
 | [`assets/script/stay-a143ff8f765edbf7.js`](assets/script/stay-a143ff8f765edbf7.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/stay.js` | `7f4a7b8170640d7479f0e0d9124dc29ee8764e5260ff39d1b67394c16294a147` |
 | [`assets/script/streaming-ui-check-8bf89de045b4284f.js`](assets/script/streaming-ui-check-8bf89de045b4284f.js) | `https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js` | `64970f9a7b230da08d7d5989605c9a9f73fbb7b94c3b3c01b2cab3eea8f09783` |
 | [`assets/script/tieba-proto-f38021eb462fc211.js`](assets/script/tieba-proto-f38021eb462fc211.js) | `https://raw.githubusercontent.com/app2smile/rules/master/js/tieba-proto.js` | `6015d737870b6d89c38a0181479ed715e07d11b5a2c3746f96f95e25835e8610` |
-| [`assets/script/weibo_json-6077b7f5c7734569.js`](assets/script/weibo_json-6077b7f5c7734569.js) | `https://ddgksf2013.top/scripts/weibo_json.js` | `c58f679b813f11d0a65270e20064d3d226cd7d9fa0941f4130f54609647a2702` |
+| [`assets/script/weibo_json-6077b7f5c7734569.js`](assets/script/weibo_json-6077b7f5c7734569.js) | `https://ddgksf2013.top/scripts/weibo_json.js` | `08d0bbc6a2e1dfbab50a5e45a86c65598c32a7658a6f756a6b20ab8b3cb274f5` |
 | [`assets/script/weixin110-31309cf9372192c0.js`](assets/script/weixin110-31309cf9372192c0.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/weixin110.js` | `46067f2f84b38afedc9115b881f1d06018feb76a17b949a596fb261abae36a7b` |
 | [`assets/script/ximalaya_json-7207e9dc08009d9d.js`](assets/script/ximalaya_json-7207e9dc08009d9d.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/ximalaya_json.js` | `2b0cb0abf3cf9eaf16e45591c947d2ab1905c2fa5aa8c1ca56ac1f3b4cf19533` |
 | [`assets/script/youtube-response-b4990e49550a5d8d.js`](assets/script/youtube-response-b4990e49550a5d8d.js) | `https://raw.githubusercontent.com/Maasea/sgmodule/refs/heads/master/Script/Youtube/youtube.response.js` | `f98483d5f5017514f82502253c0db5ce2d4ffb7839887aa2cadc22666f5a7f12` |
