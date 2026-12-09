@@ -1,15 +1,15 @@
 # AdGuard → QX 广告分流转换与上游合并统计
 
-- black_input: 310236
-- converted: 310234
+- black_input: 311751
+- converted: 311749
 - excluded: 2
 - source_added: 1
 - source_allow_excluded: 1
-- source_duplicate: 221688
-- source_valid: 221689
+- source_duplicate: 223196
+- source_valid: 223197
 - sources_ok: 1
 - unique_allow: 4
-- unique_black: 310236
+- unique_black: 311751
 - white_ambiguous: 28
 - white_input: 32
 
