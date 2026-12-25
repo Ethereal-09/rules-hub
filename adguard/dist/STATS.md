@@ -1,8 +1,8 @@
 # 合并统计
 
-- 生成时间：2026-12-24 12:16:06
+- 生成时间：2026-12-25 11:57:41
 - 上游源：7 个（成功 7，失败 0）
-- 黑名单规则：**317958** 条（去重 112580）
+- 黑名单规则：**318505** 条（去重 112845）
 - 白名单规则：**32** 条（去重 0）
 - 非 DNS 规则已跳过：2075 行（含注释/元数据）
 - 筛选范围：黑名单仅纯域名拦截（含 `$important`）；白名单保留白源全部非注释规则与黑源 `@@` 例外，仅去重，可能含非放行规则。
@@ -11,9 +11,9 @@
 |---|---|---|---|---|
 | https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt | 5943 | 4517 | 32 | OK |
 | https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt | 992 | 980 | 0 | OK |
-| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt | 124043 | 124029 | 0 | OK |
-| https://abp.oisd.nl/basic | 69663 | 69652 | 0 | OK |
-| https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt | 230377 | 229926 | 0 | OK |
+| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt | 124592 | 124578 | 0 | OK |
+| https://abp.oisd.nl/basic | 69561 | 69550 | 0 | OK |
+| https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt | 230742 | 230291 | 0 | OK |
 | https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/MobileFilter/sections/adservers.txt | 1053 | 891 | 0 | OK |
 | https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt | 574 | 543 | 0 | OK |
 
