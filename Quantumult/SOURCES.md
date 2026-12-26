@@ -3,7 +3,20 @@
 自动生成；仅记录本次成功镜像且被当前配置引用的功能文件。
 旧文件为兼容客户端缓存会保留在 assets/，不代表仍处于启用状态。
 
-本次：分流 12、重写 35、脚本引用 137；失败 0、跳过 0。
+本次：分流 12、重写 31、脚本引用 130；失败 8、跳过 0。
+
+## 未能镜像（保留上游原链接）
+
+以下条目仍指向上游地址；若上游不可达，客户端侧不会生效。
+
+- `https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-proto.js` — HTTPError: HTTP Error 503: Backend.max_conn reached
+- `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/fly.js` — HTTPError: HTTP Error 503: Backend.max_conn reached
+- `https://raw.githubusercontent.com/ddgksf2013/Scripts/master/abchina.js` — HTTPError: HTTP Error 503: Backend.max_conn reached
+- `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/amap.js` — HTTPError: HTTP Error 503: Backend.max_conn reached
+- `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/GoofishAds.conf` — HTTPError: HTTP Error 503: Backend.max_conn reached
+- `https://github.com/ddgksf2013/Rewrite/raw/master/Html/Q-Search.conf` — HTTPError: HTTP Error 503: Backend.max_conn reached
+- `https://github.com/ddgksf2013/Rewrite/raw/master/Html/Douban.conf` — HTTPError: HTTP Error 503: Backend.max_conn reached
+- `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/RedditAds.conf` — HTTPError: HTTP Error 503: Backend.max_conn reached
 
 ## 成功镜像
 
@@ -20,8 +33,8 @@
 | [`assets/filter/StreamingSE-b36e4153128bea44.list`](assets/filter/StreamingSE-b36e4153128bea44.list) | `https://raw.githubusercontent.com/ddgksf2013/Filter/master/StreamingSE.list` | `29fc51068ad90bdd6f2066e60e7b666f9f1eda31486cc4cc4bc8e7ca60a5e476` |
 | [`assets/filter/Unbreak-14877bc2dac1b851.list`](assets/filter/Unbreak-14877bc2dac1b851.list) | `https://raw.githubusercontent.com/ddgksf2013/Filter/master/Unbreak.list` | `200f6b9fb07f8570ac27b62f6b0cfbfc7b131785820dffd39a30076af0ebe13e` |
 | [`assets/filter/WeChat-b13e9db20545b0eb.list`](assets/filter/WeChat-b13e9db20545b0eb.list) | `https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list` | `f2b1097292162858845d3b4f99058f047e0715bef4a0e6202b40a10af5c38e2c` |
-| [`assets/filter/qx-84c28310906987ec.conf`](assets/filter/qx-84c28310906987ec.conf) | `https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf` | `5f515963c18d5688665e9d26be6fc9c8e5ac9a039740653b32de065480c5908e` |
-| [`assets/rewrite/AmapAds-82184e0240b0dea4.conf`](assets/rewrite/AmapAds-82184e0240b0dea4.conf) | `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/AmapAds.conf` | `8b72f89be64f0a8ae571ce47a9dd756cc9667d21b641da2c9e96f9c0f48708d1` |
+| [`assets/filter/qx-84c28310906987ec.conf`](assets/filter/qx-84c28310906987ec.conf) | `https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf` | `5715cb79663449a40632fbd461989944c97c93c5623dc776527f9cd82f5b7b8a` |
+| [`assets/rewrite/AmapAds-82184e0240b0dea4.conf`](assets/rewrite/AmapAds-82184e0240b0dea4.conf) | `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/AmapAds.conf` | `b3371d5da2aaaca66ca1af7da780d2a7195e8507d850130c058aac733037cf6a` |
 | [`assets/rewrite/Applet-3edda6ad809e23e4.conf`](assets/rewrite/Applet-3edda6ad809e23e4.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Applet.conf` | `f4f29c9c8ecf175bdd8ed733aa49af145e3261baa2c7e3354986836fb4c8f2b2` |
 | [`assets/rewrite/BiliBiliAdsLite-fda71e86f6378aac.conf`](assets/rewrite/BiliBiliAdsLite-fda71e86f6378aac.conf) | `https://ddgksf2013.top/rewrite/BiliBiliAdsLite.conf` | `9a02f59f36b632cc3acfc40e2b4ea0d57d350ec0c1ed2c56b3e0d6048ffd089e` |
 | [`assets/rewrite/BiliBiliComicsAds-051b64dfda06138b.conf`](assets/rewrite/BiliBiliComicsAds-051b64dfda06138b.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/BiliBiliComicsAds.conf` | `43f979729075573c453bc7bde7e5433a959e9f25b4cb653564b7670127399976` |
@@ -30,19 +43,15 @@
 | [`assets/rewrite/CainiaoAds-3e206220fd6b07c4.conf`](assets/rewrite/CainiaoAds-3e206220fd6b07c4.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/CainiaoAds.conf` | `f1a3bd37507d74d7bbf317a38cb7c4123c2e22fdbe42ac45d7e911fb6af0eefc` |
 | [`assets/rewrite/CheLaiLeAds-72f028a6d4350194.conf`](assets/rewrite/CheLaiLeAds-72f028a6d4350194.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/CheLaiLeAds.conf` | `346c791ffc578a20254e68f8b2045480a3f2cae5866efdce176305a3ca8f37c8` |
 | [`assets/rewrite/ChinaUnicomAds-74808e4fedc3a039.conf`](assets/rewrite/ChinaUnicomAds-74808e4fedc3a039.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/ChinaUnicomAds.conf` | `a751613faf1902f5f2a09f5a91d1359adcc270d5faaef22b433c2d89d47e26bc` |
-| [`assets/rewrite/Douban-3a6b35c8ac8223e8.conf`](assets/rewrite/Douban-3a6b35c8ac8223e8.conf) | `https://github.com/ddgksf2013/Rewrite/raw/master/Html/Douban.conf` | `bd3d95e23f1bd384b1d90478a04f1092f02416491608d450fb13679765466b52` |
 | [`assets/rewrite/FakeiOSAds-f6af9e8699077763.conf`](assets/rewrite/FakeiOSAds-f6af9e8699077763.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/FakeiOSAds.conf` | `d729d6e6d3bdce404fa12b1f7b1d1c9042c060e29407de12fcb338c32604383f` |
 | [`assets/rewrite/General-e0cbfdfca4ba0004.conf`](assets/rewrite/General-e0cbfdfca4ba0004.conf) | `https://github.com/ddgksf2013/Rewrite/raw/master/Html/General.conf` | `f759ce585a197719178cfa5fe2b48c105696c3d2cb1214d09522181233105f97` |
-| [`assets/rewrite/GoofishAds-9eb5eb7f45583927.conf`](assets/rewrite/GoofishAds-9eb5eb7f45583927.conf) | `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/GoofishAds.conf` | `fbbe20f7835a136a73f2324bd13911a87125b720a71d8053f70ac2a062066bf0` |
 | [`assets/rewrite/KeepAds-4a745da5e95d6723.conf`](assets/rewrite/KeepAds-4a745da5e95d6723.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/KeepAds.conf` | `3e230717911a7138ddab3808cc61040e57ccd03e123ee62c0e1aa226ef5441f0` |
 | [`assets/rewrite/MoJiWeatherAds-fa7e0ec740653315.conf`](assets/rewrite/MoJiWeatherAds-fa7e0ec740653315.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/MoJiWeatherAds.conf` | `d0dad880065abc642de05d5d11923bbbdbcfd4cceb351dd5a93823761e967095` |
 | [`assets/rewrite/NeteaseAds-578f8def5e05fe3f.conf`](assets/rewrite/NeteaseAds-578f8def5e05fe3f.conf) | `https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/NeteaseAds.conf` | `1e4f713d7ac050a613f023187ebb29c69e65292ac6abce4dfebfd9fe58caf499` |
 | [`assets/rewrite/NeteaseMailAds-4747e5e3960b0da3.conf`](assets/rewrite/NeteaseMailAds-4747e5e3960b0da3.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/NeteaseMailAds.conf` | `3b60dfb83759c90263db50310a947324c3760c1d513ba52eb6d0c9d39a12a949` |
-| [`assets/rewrite/Q-Search-3ad6b81b37c837ab.conf`](assets/rewrite/Q-Search-3ad6b81b37c837ab.conf) | `https://github.com/ddgksf2013/Rewrite/raw/master/Html/Q-Search.conf` | `a714d37e2b367971dc5bffa54edf47ad72d9e975e0e27d4cc182abdc2391d6af` |
 | [`assets/rewrite/QiShuiMusicAds-f7e9e5d593bdbea9.conf`](assets/rewrite/QiShuiMusicAds-f7e9e5d593bdbea9.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/QiShuiMusicAds.conf` | `4754b7eeffc2c73b61b8abc23e4a2c3a51c3fdf63f1c374277c97625c6f0a150` |
-| [`assets/rewrite/RedditAds-ebe49c71e2c9ae0b.conf`](assets/rewrite/RedditAds-ebe49c71e2c9ae0b.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/RedditAds.conf` | `053bbd7fd93080c3d30958d4174f9deaaaa4ebd5fd94a1eaf40ae67127d7edc5` |
 | [`assets/rewrite/SmzdmAds-7eac535821d42256.conf`](assets/rewrite/SmzdmAds-7eac535821d42256.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/SmzdmAds.conf` | `f180dd7ac92c2cb9039868f3831476e4b87abfe411197652cf2737198e7713ed` |
-| [`assets/rewrite/StartUpAds-5fbb5e7ff7538ed5.conf`](assets/rewrite/StartUpAds-5fbb5e7ff7538ed5.conf) | `https://ddgksf2013.top/rewrite/StartUpAds.conf` | `2eeca4fc8e504321dcb8d8666195d047087b058fa9e764b39e54e5bfd2d080e1` |
+| [`assets/rewrite/StartUpAds-5fbb5e7ff7538ed5.conf`](assets/rewrite/StartUpAds-5fbb5e7ff7538ed5.conf) | `https://ddgksf2013.top/rewrite/StartUpAds.conf` | `b0ddcb8704782d18406a8d92bfe31b69ca5bf7831ee4072fab654d896ec1c32d` |
 | [`assets/rewrite/TaoPiaoPiaoAds-3bb8fecc519e9d58.conf`](assets/rewrite/TaoPiaoPiaoAds-3bb8fecc519e9d58.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/TaoPiaoPiaoAds.conf` | `407478ae46a2fdff4dc920cedc23dbea5e5b93c463f89526e7ca87786d537022` |
 | [`assets/rewrite/TieBaAds-12247aafd15d1945.conf`](assets/rewrite/TieBaAds-12247aafd15d1945.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/TieBaAds.conf` | `f9ddb47b615bcd987d5ca19a6b3598f7e2def0b2c35dceda46e5cf23d611c05a` |
 | [`assets/rewrite/UnblockURLinWeChat-7640bb432fb6f735.conf`](assets/rewrite/UnblockURLinWeChat-7640bb432fb6f735.conf) | `https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Function/UnblockURLinWeChat.conf` | `734415667a5fa02b7f5375f8722abd0497ebbe6f3b98986646d77db56a33fd62` |
@@ -54,11 +63,10 @@
 | [`assets/rewrite/bdpan-ads-009a82ac73d71e66.js`](assets/rewrite/bdpan-ads-009a82ac73d71e66.js) | `https://ddgksf2013.top/scripts/bdpan.ads.js` | `2fdc54b1c7acd53df4ac5379485df8c50834859eed20a8b590de2da0df217ac6` |
 | [`assets/rewrite/bdpan-unlock-bf824252a4199f67.js`](assets/rewrite/bdpan-unlock-bf824252a4199f67.js) | `https://ddgksf2013.top/scripts/bdpan.unlock.js` | `00615ce6dfae37cdc5e55ae791c9353a3fb6f981d895a6fbd0b53caaaf129ecd` |
 | [`assets/rewrite/boxjs-rewrite-quanx-2ceb140b5ec5fdf9.conf`](assets/rewrite/boxjs-rewrite-quanx-2ceb140b5ec5fdf9.conf) | `https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.quanx.conf` | `39bbc01168931bc67f333468c743b8022d770e240d41b36847bc96a2aa5510f5` |
-| [`assets/rewrite/spotify-38694272e73bdcdd.conf`](assets/rewrite/spotify-38694272e73bdcdd.conf) | `https://raw.githubusercontent.com/app2smile/rules/master/module/spotify.conf` | `b100cb4ef8e15ffbb74bb37359f31148fdc5a32f171f1b3a72106ddaaaf6af41` |
+| [`assets/rewrite/spotify-38694272e73bdcdd.conf`](assets/rewrite/spotify-38694272e73bdcdd.conf) | `https://raw.githubusercontent.com/app2smile/rules/master/module/spotify.conf` | `370769b015cae0146037c23f8c8749c3b823a314b69d72cf792d443f8bee7854` |
 | [`assets/rewrite/zhihu-ads-3f17ae3cd0346511.js`](assets/rewrite/zhihu-ads-3f17ae3cd0346511.js) | `https://ddgksf2013.top/scripts/zhihu.ads.js` | `2406f0ed66b91415a46efb2b9c8d7b840d3f721310cf102f1f43840c783262da` |
 | [`assets/script/123pan-db7f8ced260f75c7.js`](assets/script/123pan-db7f8ced260f75c7.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/123pan.js` | `bde5bed66b502a330e67725183fc28a7ad5d3da74fcb20067b8c9013cd21f1aa` |
 | [`assets/script/555Ad-3d3ef868cecfcd9c.js`](assets/script/555Ad-3d3ef868cecfcd9c.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/555Ad.js` | `24e580861f900fb775adb4cbbd106ef46d946c7f47db132e3036ee29d90d2dec` |
-| [`assets/script/abchina-56531eec41cf1df7.js`](assets/script/abchina-56531eec41cf1df7.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/master/abchina.js` | `26d2b77d365bed05baac95d6bf42f8950b0899fd8e49d60ce5e8a26caa8be2c8` |
 | [`assets/script/ahfs-e583e8f4e2693b04.js`](assets/script/ahfs-e583e8f4e2693b04.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/ahfs.js` | `faebd8707d3d25183764ceceda4620fc1be6d1c34e6b9abf19722df42a48b9ba` |
 | [`assets/script/amap-b2c0f8aafb2f13cd.js`](assets/script/amap-b2c0f8aafb2f13cd.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/amap.js` | `936aaaf97cf69b8a5a25ba49303c0470a16ac48851e8bf58080ff9f129ff7c48` |
 | [`assets/script/amdc-ef90ca68bf9216b4.js`](assets/script/amdc-ef90ca68bf9216b4.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/amdc.js` | `8217f2150f8d12ae04d2c49b5da0a838e83f4de68b34df71c2da16cc1267898f` |
@@ -73,8 +81,6 @@
 | [`assets/script/chelaile-e5c5def3fc5ea2b2.js`](assets/script/chelaile-e5c5def3fc5ea2b2.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/chelaile.js` | `5ac31e6d28f37526c61efac734e34211a55e4afde5f5bb8bea94eaa543c04e95` |
 | [`assets/script/coolapk-b6d2854e467177b4.js`](assets/script/coolapk-b6d2854e467177b4.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/coolapk.js` | `79b28bcbeb4b7b150a21ed20d7d50d9cee2bb91ff5110e9f34dc3be54b0991e4` |
 | [`assets/script/dict-3870622a38761496.js`](assets/script/dict-3870622a38761496.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/dict.js` | `cb80f9bcc73f21bb2a61650db6c203faf40373d97b99c752a07c113cd2c635a1` |
-| [`assets/script/douban-f89b84fd7f96c357.js`](assets/script/douban-f89b84fd7f96c357.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/douban.js` | `ee2de7bbbf4cd8aee45956f8ddda2945db8fd5d7377934be9497c6138ed5d583` |
-| [`assets/script/fly-52681dc27da9509a.js`](assets/script/fly-52681dc27da9509a.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/fly.js` | `83a8f1d03b3b5fa903b9d31102f12bce0eadd238eac5325f1e1ee032c090cdeb` |
 | [`assets/script/hanglvzongheng-5ae2830a3bb127b5.js`](assets/script/hanglvzongheng-5ae2830a3bb127b5.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/hanglvzongheng.js` | `24173b13433fc3c46b29577301c044425b1159f24f6fe577eef9a8227120f201` |
 | [`assets/script/iqiyi_open_ads-a121ed1c1e7631ae.js`](assets/script/iqiyi_open_ads-a121ed1c1e7631ae.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/iqiyi_open_ads.js` | `e98f28a8d930fa2c873ed6fa1b618d60a7360ced8b6bd6a4ed40f76085400f5f` |
 | [`assets/script/ithome-a5694d75631c6b9e.js`](assets/script/ithome-a5694d75631c6b9e.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/ithome.js` | `e8e1210c6a10d98258e56821267bcc2c66455633765263acb3d3ff423d254ece` |
@@ -86,13 +92,11 @@
 | [`assets/script/qidian-31c2534f03f3ad0c.js`](assets/script/qidian-31c2534f03f3ad0c.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/qidian.js` | `020399e7a5571227ad7cb7e8515c39bb3b5fbab9874e0ab3c2a6bee5240163a5` |
 | [`assets/script/quark-1f0bd1771212e8a8.js`](assets/script/quark-1f0bd1771212e8a8.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/master/quark.js` | `a80632f4308d8971f2ee1b42cb1b2c3b72c90ec5619ed33849fcc0fcbf0f1bcc` |
 | [`assets/script/redbook-ads-5be593ff34e02be2.js`](assets/script/redbook-ads-5be593ff34e02be2.js) | `https://ddgksf2013.top/scripts/redbook.ads.js` | `f75ed15254d4bd23454fd0019cf340b581ad60cf8bb2c355e09e0e32a98fc74d` |
-| [`assets/script/reddit-48085fb91a7c7047.js`](assets/script/reddit-48085fb91a7c7047.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/reddit.js` | `9fba62bb23f38607739e135376c88c8276d4f26d7e1cac478ad7467cedd0590e` |
-| [`assets/script/resource-parser-c902cf3dfff6582b.js`](assets/script/resource-parser-c902cf3dfff6582b.js) | `https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js` | `00cf5cd1b453a50a25afd4b54c88d6de71eb28767c24710eb1400d2c5de5daf8` |
+| [`assets/script/resource-parser-c902cf3dfff6582b.js`](assets/script/resource-parser-c902cf3dfff6582b.js) | `https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js` | `79750c1dc36e7a94a895de3e7c10dfedab87a0e0bd7e4874e5cff3bf70defa43` |
 | [`assets/script/server-info-pure-92d554be504a797e.js`](assets/script/server-info-pure-92d554be504a797e.js) | `https://ddgksf2013.top/scripts/server-info-pure.js` | `559874ea79fd4faf387f6b0d3155928d7ef2275a296c7ac850a23343804e00f3` |
 | [`assets/script/shunfeng_json-461096dfcbd48193.js`](assets/script/shunfeng_json-461096dfcbd48193.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/shunfeng_json.js` | `63d75bd700e36799dfa1b2fd0111e5ed26c27e9db910b096e902ae62d017cb56` |
 | [`assets/script/smzdm_json-dbdcc5fc1c239242.js`](assets/script/smzdm_json-dbdcc5fc1c239242.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/smzdm_json.js` | `cbcabf770447117a66358314950a4233448eeb86274ccfb96d148294d327eece` |
 | [`assets/script/spotify-json-02086290c7c6ac68.js`](assets/script/spotify-json-02086290c7c6ac68.js) | `https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-json.js` | `41cf1074770cdef3948baa12ff4a8db9045d1cac888714c8b7e69909eb531bc9` |
-| [`assets/script/spotify-proto-99449675fd0d0002.js`](assets/script/spotify-proto-99449675fd0d0002.js) | `https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-proto.js` | `2e6850e888d092905c766f0bbedc4b4afb9a712330970cc1265105d7fb4995d0` |
 | [`assets/script/spotify-qx-header-d075fa04e43daa6e.js`](assets/script/spotify-qx-header-d075fa04e43daa6e.js) | `https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-qx-header.js` | `77267bc9bdcc8a2bc8eb1e70fffaeee0fb0c097a076bc9040b6c430acf051f3c` |
 | [`assets/script/startup-e04e0208e113d650.js`](assets/script/startup-e04e0208e113d650.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/startup.js` | `94c0f1d3a0e6c9e0188a78d9cc937c8fdcf7c06ce87a3225ae37c3a3468f21aa` |
 | [`assets/script/stay-a143ff8f765edbf7.js`](assets/script/stay-a143ff8f765edbf7.js) | `https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/stay.js` | `7f4a7b8170640d7479f0e0d9124dc29ee8764e5260ff39d1b67394c16294a147` |
