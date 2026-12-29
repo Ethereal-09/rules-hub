@@ -1,6 +1,6 @@
 ! Title: AdGuard Home 白名单（未筛选混合规则）
 ! Homepage: https://github.com/Ethereal-09/rules-hub
-! Last modified: 2026-12-28 11:59:29
+! Last modified: 2026-12-29 13:23:24
 ! 规则数: 32
 !
 ! 本文件由 GitHub Actions 自动生成，每天定时更新，请勿手动修改。
